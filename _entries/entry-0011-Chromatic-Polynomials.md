@@ -536,7 +536,7 @@ $$
 e_1<e_2<\cdots< e_m,
 $$
 
-and choose a spanning tree $T$ for which the **sum of the ranks of its edges is as large as possible**. If $T$ contained in $C-\lbrace e\rbrace$, with $e$ the largest edge of $C$, then $e\notin T$. Replace any $f\in C-\lbrace e\rbrace$ by $e$. Since $e>f$, the rank sum strictly increases -- a contradiction. Thus a broken-circuit-free spanning tree exists. By Proposition 1, every subset of this tree is broken-circuit-free. Hence, by taking $i$-edge subsets of the tree, broken-circuit-free sets exist for every $0\leq i\leq n-1$.
+and choose a spanning tree $T$ for which the **sum of the ranks of its edges is as large as possible**. If $T$ contained $C-\lbrace e\rbrace$, with $e$ the largest edge of $C$, then $e\notin T$. Replace any $f\in C-\lbrace e\rbrace$ by $e$. Since $e>f$, the rank sum strictly increases -- a contradiction. Thus a broken-circuit-free spanning tree exists. By Proposition 1, every subset of this tree is broken-circuit-free. Hence, by taking $i$-edge subsets of the tree, broken-circuit-free sets exist for every $0\leq i\leq n-1$.
 
 $\blacksquare$
 
