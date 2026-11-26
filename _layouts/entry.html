@@ -40,9 +40,16 @@ layout: default
         <p class="entry-download" style="margin-bottom: 0.5rem;">
           <a href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener" style="font-weight: bold; text-decoration: none;">View PDF ↗</a>
         </p>
-        <p class="pdf-note" style="font-size: 0.9rem; color: #555; margin: 0;">
-          🖼️ The PDF version of this entry contains any diagrams referenced.
-        </p>
+        {% unless page.show_pdf_diagram_note == false %}
+          <p class="pdf-note" style="font-size: 0.9rem; color: #555; margin: 0;">
+            🖼️ The PDF version of this entry contains any diagrams referenced.
+          </p>
+        {% endunless %}
+        {% if page.rendering_notice %}
+          <p class="rendering-notice" style="font-size: 0.9rem; color: #555; line-height: 1.5; margin: 0.5rem auto 0; max-width: 48rem;">
+            <strong>A note to readers.</strong> {{ page.rendering_notice | escape }}
+          </p>
+        {% endif %}
       </div>
     {% endif %}
 
