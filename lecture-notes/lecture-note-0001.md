@@ -15,6 +15,9 @@ Author: GRT
 Published: December 26, 2026  
 Lecture Note 0001 · 12 pages
 
+**Intended audience:** Upper undergraduates  
+**Prerequisites:** None
+
 ## Overview
 
 Whereas Euclidean triangles can have arbitrarily large area, the areas of all hyperbolic triangles are bounded by a single finite constant. Starting from limiting parallelism, this lecture constructs the midlines of asymptotic triangles, establishes finite area for singly and doubly asymptotic triangles, and proves that all trilimit (triply asymptotic) triangles are congruent and have finite area. The final argument embeds any ordinary triangle in such a trilimit triangle and deduces the universal bound.
