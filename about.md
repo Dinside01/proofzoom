@@ -6,60 +6,65 @@ permalink: /about/
 
 ## About ProofZoom
 
-*Foundational concepts, with optional zoom-ins to resolve pain points in proofs.*
+*Ideas behind proofs. Intermediate steps where needed.*
 
-ProofZoom was created for the moment when a proof almost makes sense—but not quite.
+ProofZoom was created for the moment when a proof almost makes sense—but not quite. It is a freely accessible mathematical platform for readers seeking not only correct proofs, but also the ideas that make those proofs possible.
 
-ProofZoom is a free platform offering concise expository essays on foundational mathematical concepts and important proofs. Entries are freely readable online, and many include downloadable PDF versions for study, teaching, or offline reading.
-
-Each essay has two aims: to present the main idea with elegance and clarity, and to provide optional zoom-ins at the points where readers are most likely to stumble.
-
-Many mathematical proofs are correct but compressed. The central idea may be hidden behind technical detail, or a crucial local step may be passed over too quickly. ProofZoom addresses both problems.
-
-Each entry explains a **foundational concept**, presents a **main result**, includes supporting results leading to it, and gives clear proofs. When a proof contains a local pain point, a **PZoom box** may provide an optional zoom-in: a hidden sub-proof that readers can open when they want the missing detail.
-
-Thus ProofZoom serves as both a conceptual guide and a proof companion. It keeps the main argument readable while making the difficult steps available exactly where they are needed.
-
----
+Many mathematical arguments are correct but compressed. The central idea may be obscured by technical details, or an important intermediate step may be left to the reader. ProofZoom seeks to preserve the clarity and elegance of the main argument while making the reasons behind it available.
 
 ## Mission
 
-**ProofZoom presents foundational mathematical concepts through elegant expository essays, with optional zoom-ins that resolve the pain points hidden inside concise proofs.**
+**To make mathematical concepts and proofs accessible through rigorous, illuminating exposition that encourages discovery and understanding.**
 
 ---
 
-## How ProofZoom Entries Are Written
+## Three Components of ProofZoom
 
-Each entry highlights four essential components:
+### [Essays]({{ '/entries/' | relative_url }})
+
+Our essays develop mathematical ideas, illuminate important proofs, and explain the insights behind them. They aim to keep the main argument concise while providing optional zoom-ins (PZoom boxes) at points where a reader may need intermediate reasoning. Essays are available online and, where provided, as downloadable PDFs.
+
+### Resources
+
+Resources develop mathematical concepts systematically, often from prerequisites to more advanced applications. Unlike an essay centred on a particular result, a Resource may build the conceptual background needed for many results. The first Resource, *Discovering Tensors*, is in preparation.
+
+### [Lecture Notes]({{ '/lecture-notes/' | relative_url }})
+
+Lecture Notes are carefully crafted teaching materials contributed by mathematicians. They may be drawn from actual courses and retain their pedagogical character: definitions, propositions, proofs, diagrams, questions, and exercises as appropriate. They are made available as PDFs and need not follow the format of a ProofZoom essay.
+
+---
+
+## How ProofZoom Essays Are Written
+
+Each essay highlights four essential components:
 
 **Foundational Concept**  
-The mathematical idea or result at the center of the entry.
+The mathematical idea or result at the centre of the essay.
 
 **Central Idea**  
 The key insight behind the result and its role within the subject.
 
 **Proof**  
-A clear and rigorous derivation, written to preserve the main flow of the argument.
+A clear and rigorous derivation written to preserve the main flow of the argument.
 
 **PZoom Boxes**  
-Optional zoom-ins at proof pain points. These boxes supply local sub-proofs or missing intermediate steps without cluttering the main proof.
+Optional zoom-ins that supply intermediate reasoning or local sub-proofs without interrupting the main exposition.
 
 ---
 
 ## Submissions
 
-ProofZoom welcomes essays written by mathematicians for curation and posting on ProofZoom.org.
+ProofZoom welcomes essays written by mathematicians for curation and posting on ProofZoom.org. A submitted essay should explain a mathematical concept, present a main result and supporting results, and give clear proofs. Essays should ideally be under 15 pages; longer topics may be developed across several essays.
 
-A submitted essay should explain a foundational mathematical concept and include a main result, supporting results leading to it, and proofs. Essays should ideally be under 15 pages. Concepts requiring more space may be split into more than one essay.
+To respect author privacy, published essays identify authors by their initials and do not list institutional affiliations. See the [Contributors page]({{ '/contributors/' | relative_url }}) for submission details.
 
-To respect author privacy, published essays will identify the author by a string formed from the first letters of the parts of the author's name. No institutional affiliation will be listed.
-
-Submissions may be sent to:
-
-**editor@proofzoom.org**
+Correspondence may be sent to **editor@proofzoom.org**.
 
 ---
 
-## Guiding Principle
+## Guiding Principles
 
-**Present foundational concepts elegantly. Provide optional zoom-ins where proofs become painful.**
+- Minimize the prose, not the reasoning.
+- Encourage discovery before explanation.
+- Let the need for a mathematical concept arise before introducing the concept itself.
+- Preserve the elegance of a proof without making its brevity an obstacle to understanding.
