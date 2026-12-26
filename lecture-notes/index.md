@@ -16,6 +16,6 @@ Unlike ProofZoom essays, Lecture Notes retain the form and pedagogical sequence 
 
 In hyperbolic geometry, the areas of all triangles are bounded by a single finite constant, regardless of their side lengths. This lecture develops limiting parallelism, the midlines of asymptotic triangles, and the congruence and finite area of trilimit triangles to establish this surprising contrast with Euclidean geometry.
 
-Hyperbolic geometry · Lecture 15 · December 13, 2026 · 13 pages
+Hyperbolic geometry · Lecture 15 · December 13, 2026 · 12 pages
 
 [Read about the lecture note]({{ '/lecture-notes/lecture-note-0001/' | relative_url }}) · [Download PDF]({{ '/lecture-notes/Boundedness.pdf' | relative_url }})

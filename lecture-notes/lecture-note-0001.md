@@ -13,7 +13,7 @@ permalink: /lecture-notes/lecture-note-0001/
 Lecture date: December 13, 2026  
 Author: GRT  
 Published: December 26, 2026  
-Lecture Note 0001 · 13 pages
+Lecture Note 0001 · 12 pages
 
 ## Overview
 
